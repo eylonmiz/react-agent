@@ -1,5 +1,5 @@
 import React from 'react';
-import cn from 'classnames';
+import { cn } from '../../../lib/utils';
 import { Box, Skeleton } from '../../ui';
 import exampleJson from './example-json.json';
 
